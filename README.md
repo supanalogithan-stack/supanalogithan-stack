@@ -19,10 +19,7 @@
 
 ---
 
-## 🤝 Connect With Me
-- 📧 Email: your-email@example.com
-- 💼 LinkedIn: [Your LinkedIn](#)
-- 🌐 Portfolio: [Your Website](#)
+
 
 ---
 
